@@ -2,4 +2,7 @@ streamlit
 pandas
 networkx
 matplotlib
+streamlit
 torch
+torchvision
+Pillow
